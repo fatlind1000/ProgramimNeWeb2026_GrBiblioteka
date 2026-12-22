@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- UTF-8 shfaq ë dhe ç. Viewport përshtat faqen me ekranin. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalogu | Fletë</title>
+  <link rel="icon" href="images/plaku-dhe-deti.jpg">
+
+  <!-- CSS është i përbashkët. Me defer, JS pret derisa të lexohet HTML-ja. -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/katalogu.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Fletë.</strong>
+    <!-- href tregon ku shkon lidhja. aria-current shënon faqen e hapur. -->
+    <nav>
+      <a href="index.html">Ballina</a>
+      <a href="katalogu.html" aria-current="page">Katalogu</a>
+      <a href="kontakti.html">Kontakti</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Katalogu i librave</h1>
+
+    <!-- for dhe id lidhin etiketën me fushën. -->
+    <label for="kerko">Kërko sipas titullit</label>
+    <input id="kerko" type="search" placeholder="P.sh. Kështjella">
+
+    <!-- hidden e mban mesazhin të fshehur në fillim. -->
+    <p id="bosh" hidden>Nuk u gjet asnjë libër. Fshije kërkimin për të parë të gjithë librat.</p>
+
+    <!-- Një article për çdo libër. JavaScript kërkon vetëm te titulli h2. -->
+    <div class="kartelat">
+      <article>
+        <img src="images/plaku-dhe-deti.jpg" alt="Kopertina e librit «Plaku dhe deti» nga Ernest Hemingway">
+        <h2>Plaku dhe deti</h2>
+        <strong>Ernest Hemingway</strong>
+        <p>Një peshkatar kuban përballet me një peshk gjigant larg bregut.</p>
+      </article>
+
+      <article>
+        <img src="images/princi-i-vogel.jpg" alt="Kopertina e librit «Princi i vogël» nga Antoine de Saint-Exupéry">
+        <h2>Princi i vogël</h2>
+        <strong>Antoine de Saint-Exupéry</strong>
+        <p>Një udhëtar i vogël i tregon një piloti çfarë ka mësuar për miqësinë.</p>
+      </article>
+
+      <article>
+        <img src="images/keshtjella.jpg" alt="Kopertina e librit «Kështjella» nga Ismail Kadare">
+        <h2>Kështjella</h2>
+        <strong>Ismail Kadare</strong>
+        <p>Një ushtri osmane rrethon një kështjellë shqiptare dhe pret dorëzimin e saj.</p>
+      </article>
+
+      <article>
+        <img src="images/metamorfoza.jpg" alt="Kopertina e librit «Metamorfoza» nga Franz Kafka">
+        <h2>Metamorfoza</h2>
+        <strong>Franz Kafka</strong>
+        <p>Gregor Samsa zgjohet i shndërruar në insekt dhe sheh si ndryshon familja e tij.</p>
+      </article>
+
+      <article>
+        <img src="images/ishulli-i-thesarit.jpg" alt="Kopertina e librit «Ishulli i thesarit» nga Robert Louis Stevenson">
+        <h2>Ishulli i thesarit</h2>
+        <strong>Robert Louis Stevenson</strong>
+        <p>Një hartë e vjetër e nis Xhim Hokinsin në një udhëtim mes piratëve.</p>
+      </article>
+
+      <article>
+        <img src="images/kronike-ne-gur.jpg" alt="Kopertina e librit «Kronikë në gur» nga Ismail Kadare">
+        <h2>Kronikë në gur</h2>
+        <strong>Ismail Kadare</strong>
+        <p>Një fëmijë rrëfen jetën në Gjirokastër gjatë Luftës së Dytë Botërore.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>Fletë · Biblioteka e lexuesit</footer>
+</body>
+</html>

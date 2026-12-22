@@ -1,0 +1,90 @@
+/* Gjerësia përfshin edhe padding dhe border. */
+* { box-sizing: border-box; }
+
+body {
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 18px;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  background: #faf8f1;
+  color: #183d38;
+}
+
+/* Flexbox i vendos dy pjesët e secilit rresht pranë njëra-tjetrës. */
+header, .hyrja {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  gap: 16px;
+}
+
+header { border-bottom: 1px solid #bacbc1; }
+strong { color: #943e27; }
+header strong, h1, h2 { font-family: Georgia, serif; }
+header strong, h1 { font-size: 36px; }
+h2 { margin: 8px 0; }
+a { color: #14534a; }
+nav a { margin: 0 6px; }
+a[aria-current] { color: #943e27; font-weight: bold; }
+
+/* Konturi blu tregon fokusin kur shtypim Tab. */
+:focus-visible { outline: 3px solid blue; outline-offset: 3px; }
+
+img {
+  margin: 5px;
+  height: 200px;
+  max-width: 95%;
+  box-shadow: 2px 4px 8px #c1beb2;
+}
+
+/* Grid i ndan kartelat në tri kolona të barabarta. */
+.kartelat {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+
+/* padding lë hapësirë brenda kornizës. */
+article, form, .plani {
+  background: white;
+  border: 1px solid #d6d8ce;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+article { text-align: center; }
+.plani { background: #e6eee4; }
+.plani input { max-width: 180px; }
+form { max-width: 600px; }
+
+/* Fushat vendosen poshtë etiketave të tyre. */
+label { display: block; font-weight: bold; }
+input, select, textarea {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #768882;
+  border-radius: 5px;
+}
+input, select, textarea { width: 100%; }
+form label { margin: 12px 0 4px; }
+button { font: inherit; border: none; }
+button, .hyrja a {
+  display: inline-block;
+  background: #14534a;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+footer { margin: 32px 0; border-top: 1px solid #bacbc1; padding-top: 16px; }
+
+/* Në ekran të vogël vendosim një kartelë në rresht. */
+@media (max-width: 760px) {
+  h1 { font-size: 30px; }
+  .kartelat { grid-template-columns: 1fr; }
+  header, .hyrja { flex-direction: column; }
+}

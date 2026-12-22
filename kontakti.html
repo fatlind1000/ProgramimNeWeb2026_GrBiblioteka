@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- UTF-8 shfaq ë dhe ç. Viewport përshtat faqen me ekranin. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakti | Fletë</title>
+  <link rel="icon" href="images/plaku-dhe-deti.jpg">
+
+  <!-- CSS është i përbashkët. Me defer, JS pret derisa të lexohet HTML-ja. -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/kontakti.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Fletë.</strong>
+    <!-- href tregon ku shkon lidhja. aria-current shënon faqen e hapur. -->
+    <nav>
+      <a href="index.html">Ballina</a>
+      <a href="katalogu.html">Katalogu</a>
+      <a href="kontakti.html" aria-current="page">Kontakti</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Kontakti</h1>
+    <p>Provo të sugjerosh një libër. Ky formular nuk dërgon të dhëna.</p>
+
+    <form>
+      <!-- for lidhet me id. name emërton të dhënën. required e bën fushën të detyrueshme. -->
+      <label for="emri">Emri</label>
+      <input id="emri" name="emri" type="text" required>
+
+      <!-- Shfletuesi kontrollon formatin e emailit. -->
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <!-- Për të vazhduar, duhet zgjedhur një temë me vlerë jo të zbrazët. -->
+      <label for="tema">Tema</label>
+      <select id="tema" name="tema" required>
+        <option value="">Zgjidh temën</option>
+        <option>Sugjerim libri</option>
+        <option>Pyetje për katalogun</option>
+      </select>
+
+      <!-- JavaScript kontrollon gjatësinë e mesazhit. -->
+      <label for="mesazhi">Mesazhi (të paktën 10 karaktere)</label>
+      <textarea id="mesazhi" name="mesazhi" rows="4" required></textarea>
+
+      <button type="submit">Kontrollo formularin</button>
+      <p id="rezultati" role="status"></p>
+    </form>
+  </main>
+
+  <footer>Fletë · Biblioteka e lexuesit</footer>
+</body>
+</html>

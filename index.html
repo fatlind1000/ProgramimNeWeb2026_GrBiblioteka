@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- UTF-8 shfaq ë dhe ç. Viewport përshtat faqen me ekranin. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ballina | Fletë</title>
+  <link rel="icon" href="images/plaku-dhe-deti.jpg">
+
+  <!-- CSS është i përbashkët. Me defer, JS pret derisa të lexohet HTML-ja. -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/index.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Fletë.</strong>
+    <!-- href tregon ku shkon lidhja. aria-current shënon faqen e hapur. -->
+    <nav>
+      <a href="index.html" aria-current="page">Ballina</a>
+      <a href="katalogu.html">Katalogu</a>
+      <a href="kontakti.html">Kontakti</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- h1 është titulli kryesor. Çdo li është një pikë e listës. -->
+    <section class="hyrja">
+      <div>
+        <h1>Çfarë do të lexosh sot?</h1>
+        <ul>
+          <li>Për një aventurë në det, provo <i>Plaku dhe deti</i>.</li>
+          <li>Për një roman historik, zgjidh <i>Kështjella</i>.</li>
+        </ul>
+        <a href="katalogu.html">Shfleto të gjashtë librat →</a>
+      </div>
+
+      <!-- src tregon ku ndodhet fotoja. alt e përshkruan me fjalë. -->
+      <div>
+        <img src="images/plaku-dhe-deti.jpg" alt="Kopertina e librit Plaku dhe deti">
+        <img src="images/keshtjella.jpg" alt="Kopertina e librit Kështjella">
+      </div>
+    </section>
+
+    <section class="plani">
+      <h2>Plani i leximit</h2>
+      <p>Synimi yt është të lexosh 10 faqe në ditë.</p>
+
+      <!-- Lejohen vetëm numra të plotë nga 1 deri në 7. -->
+      <label for="dite">Sa ditë do të lexosh këtë javë?</label>
+      <input id="dite" type="number" min="1" max="7" step="1" required placeholder="1 deri në 7">
+
+      <!-- JavaScript e vendos përgjigjen në këtë paragraf. -->
+      <p id="totali" role="status"></p>
+    </section>
+  </main>
+
+  <footer>Fletë · Biblioteka e lexuesit</footer>
+</body>
+</html>
