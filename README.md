@@ -134,7 +134,7 @@ Projekti është individual, me miratimin e profesorit.
 
 | Studenti | Puna e realizuar | Commit-et |
 |---|---|---|
-| Fatlind Krasniqi | Krijimi i repository-t, shqyrtimi i strukturës së projektit dhe ushtrimi praktik i ndryshimit të kolonave në CSS Grid | Në plotësim |
+| Fatlind Krasniqi | Krijimi i repository-t, shqyrtimi i strukturës së projektit dhe ushtrimi praktik i ndryshimit të kolonave në CSS Grid | [Commit-i i parë](https://github.com/fatlind1000/ProgramimNeWeb2026_GrBiblioteka/commit/825ab4d) |
 
 ## Testimi i projektit
 
